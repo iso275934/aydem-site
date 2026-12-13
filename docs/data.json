@@ -1,9 +1,9 @@
 {
- "olusturma": "2026-12-12T22:57:22+03:00",
+ "olusturma": "2026-12-13T22:21:46+03:00",
  "yil": 2026,
  "onceki_yil": 2025,
  "baslangic": "2026-10-01",
- "bitis": "2026-12-11",
+ "bitis": "2026-12-12",
  "veri_baslangici": "2025-10-01",
  "kur_onaylandi": true,
  "gunluk": [
@@ -726,28 +726,38 @@
    "ciro_onceki": 13868872.3793,
    "ciro_simdiki": 25073259.435399998,
    "ciro_degisim": 0.8078801758117782
+  },
+  {
+   "gun": 73,
+   "etiket": "12.12",
+   "uretim_onceki": 3964.99,
+   "uretim_simdiki": 9107.59,
+   "uretim_degisim": 1.2970020100933422,
+   "ciro_onceki": 11058483.204599999,
+   "ciro_simdiki": 26660486.993199997,
+   "ciro_degisim": 1.4108629094910619
   }
  ],
  "ozet": {
   "uretim": {
-   "onceki": 251940.44,
-   "simdiki": 507755.06,
-   "oran": 2.0153773645866457
+   "onceki": 255905.43,
+   "simdiki": 516862.65,
+   "oran": 2.019740847234074
   },
   "ciro": {
-   "onceki": 645059199.9168999,
-   "simdiki": 1423625802.7061,
-   "oran": 2.2069692252889337
+   "onceki": 656117683.1214999,
+   "simdiki": 1450286289.6993,
+   "oran": 2.21040573514117
   }
  },
  "ortalamalar": [
   {
-   "donem": "01.10.2025 → 11.12.2026",
-   "gun": 437,
-   "ort_uretim_mwh": 6499.437070938215,
-   "ort_ciro_tl": 15482338.083156062,
-   "oran_uretim": 1.0850406787757558,
-   "oran_ciro": 1.2771055952234867,
+   "donem": "01.10.2025 → 12.12.2026",
+   "gun": 438,
+   "ort_uretim_mwh": 6505.3917579908675,
+   "ort_ciro_tl": 15507858.971078537,
+   "oran_uretim": 1.0883756947113195,
+   "oran_ciro": 1.2810882219385553,
    "referans": false
   },
   {
@@ -755,8 +765,8 @@
    "gun": 31,
    "ort_uretim_mwh": 3248.8190322580645,
    "ort_ciro_tl": 8200991.122961288,
-   "oran_uretim": 2.1706821897708384,
-   "oran_ciro": 2.410998902044978,
+   "oran_uretim": 2.1793489276167817,
+   "oran_ciro": 2.422504204364892,
    "referans": false
   },
   {
@@ -764,8 +774,8 @@
    "gun": 30,
    "ort_uretim_mwh": 3558.47,
    "ort_ciro_tl": 8982113.175783334,
-   "oran_uretim": 1.9817937515592687,
-   "oran_ciro": 2.2013283740900875,
+   "oran_uretim": 1.989706327149759,
+   "oran_ciro": 2.2118331272974943,
    "referans": false
   },
   {
@@ -773,15 +783,15 @@
    "gun": 31,
    "ort_uretim_mwh": 3669.1454838709683,
    "ort_ciro_tl": 9826078.84772258,
-   "oran_uretim": 1.9220152599866525,
-   "oran_ciro": 2.012255437755115,
+   "oran_uretim": 1.92968916198516,
+   "oran_ciro": 2.021857933690151,
    "referans": false
   },
   {
-   "donem": "Ekim 2026 (1 Ekim → 11.12)",
-   "gun": 72,
-   "ort_uretim_mwh": 7052.153611111111,
-   "ort_ciro_tl": 19772580.593140278,
+   "donem": "Ekim 2026 (1 Ekim → 12.12)",
+   "gun": 73,
+   "ort_uretim_mwh": 7080.310273972603,
+   "ort_ciro_tl": 19866935.47533288,
    "oran_uretim": null,
    "oran_ciro": null,
    "referans": true
@@ -791,182 +801,182 @@
   {
    "santral": "TOKAT AKINCI HES-40W0000000123233",
    "mekanizma": "YEKDEM",
-   "uretim_onceki": 52746.41,
-   "uretim_simdiki": 117621.44,
-   "uretim_degisim": 1.229942094637341,
-   "ciro_onceki": 140563908.009,
-   "ciro_simdiki": 339384902.976,
-   "ciro_degisim": 1.4144526698437407
+   "uretim_onceki": 54274.91,
+   "uretim_simdiki": 119712.94,
+   "uretim_degisim": 1.205677356259089,
+   "ciro_onceki": 144637207.65899998,
+   "ciro_simdiki": 345419717.076,
+   "ciro_degisim": 1.3881802107958934
   },
   {
    "santral": "UŞAK RES-40W000000007459X",
    "mekanizma": "PTF",
-   "uretim_onceki": 59274.22,
-   "uretim_simdiki": 86252.63,
-   "uretim_degisim": 0.455145761513184,
-   "ciro_onceki": 153987674.062,
-   "ciro_simdiki": 229711024.302,
-   "ciro_degisim": 0.49174942540863054
+   "uretim_onceki": 59778.22,
+   "uretim_simdiki": 88187.52,
+   "uretim_degisim": 0.4752449972581987,
+   "ciro_onceki": 155466804.452,
+   "ciro_simdiki": 236010388.4352,
+   "ciro_degisim": 0.5180757671523868
   },
   {
    "santral": "ARDAHAN AKINCI HES-40W0000000084452",
    "mekanizma": "YEKDEM",
-   "uretim_onceki": 17417.41,
-   "uretim_simdiki": 46839.87,
-   "uretim_degisim": 1.6892557504244317,
-   "ciro_onceki": 46415655.908999994,
-   "ciro_simdiki": 135151760.898,
-   "ciro_degisim": 1.9117710016415836
+   "uretim_onceki": 17513.16,
+   "uretim_simdiki": 47636.51,
+   "uretim_degisim": 1.72004081502139,
+   "ciro_onceki": 46670820.084,
+   "ciro_simdiki": 137450385.954,
+   "ciro_degisim": 1.9451032938056652
   },
   {
    "santral": "DÜZCE AKSU HES-40W000000007460B",
    "mekanizma": "PTF",
-   "uretim_onceki": 2007.9199999999998,
-   "uretim_simdiki": 32566.440000000002,
-   "uretim_degisim": 15.218992788557316,
-   "ciro_onceki": 6008947.9382,
-   "ciro_simdiki": 96356107.8443,
-   "ciro_degisim": 15.035437290402584
+   "uretim_onceki": 2387.44,
+   "uretim_simdiki": 32860.22,
+   "uretim_degisim": 12.763788828200918,
+   "ciro_onceki": 7138670.9141999995,
+   "ciro_simdiki": 97274639.2207,
+   "ciro_degisim": 12.626435563405034
   },
   {
    "santral": "TOROS HES-40W000000006541G",
    "mekanizma": "PTF",
-   "uretim_onceki": 2801.38,
-   "uretim_simdiki": 28204.48,
-   "uretim_degisim": 9.068066452962467,
-   "ciro_onceki": 7958930.727,
-   "ciro_simdiki": 85965280.4543,
-   "ciro_degisim": 9.801109269951308
-  },
-  {
-   "santral": "DERELİ HES-40W000000007201Z",
-   "mekanizma": "PTF",
-   "uretim_onceki": 15935.28,
-   "uretim_simdiki": 27503.920000000002,
-   "uretim_degisim": 0.7259765752468736,
-   "ciro_onceki": 44564697.4309,
-   "ciro_simdiki": 80368293.0977,
-   "ciro_degisim": 0.8034071301014762
+   "uretim_onceki": 2891.68,
+   "uretim_simdiki": 28525.88,
+   "uretim_degisim": 8.864812150722072,
+   "ciro_onceki": 8229449.5686,
+   "ciro_simdiki": 86976713.9052,
+   "ciro_degisim": 9.568958856867575
   },
   {
    "santral": "SÖKE RES-40W000000009583M",
    "mekanizma": "YEKDEM",
-   "uretim_onceki": 34979.74,
-   "uretim_simdiki": 35115.73,
-   "uretim_degisim": 0.003887678982176679,
-   "ciro_onceki": 73242328.59899999,
-   "ciro_simdiki": 79610871.483,
-   "ciro_degisim": 0.08695167133294768
+   "uretim_onceki": 35225.47,
+   "uretim_simdiki": 35918.77,
+   "uretim_degisim": 0.019681781392838715,
+   "ciro_onceki": 73756850.3595,
+   "ciro_simdiki": 81431443.467,
+   "ciro_degisim": 0.10405261436860536
+  },
+  {
+   "santral": "DERELİ HES-40W000000007201Z",
+   "mekanizma": "PTF",
+   "uretim_onceki": 16369.28,
+   "uretim_simdiki": 27757.36,
+   "uretim_degisim": 0.6956982836141845,
+   "ciro_onceki": 45872040.8809,
+   "ciro_simdiki": 81172639.339,
+   "ciro_degisim": 0.7695449729335742
   },
   {
    "santral": "YALOVA RES-40W000000009582O",
    "mekanizma": "YEKDEM",
-   "uretim_onceki": 20742.39,
-   "uretim_simdiki": 34132.33,
-   "uretim_degisim": 0.6455350612923585,
-   "ciro_onceki": 43431453.3015,
-   "ciro_simdiki": 77381405.343,
-   "ciro_degisim": 0.7816904446144208
+   "uretim_onceki": 20783.54,
+   "uretim_simdiki": 35068.79,
+   "uretim_degisim": 0.6873347851232272,
+   "ciro_onceki": 43517615.229,
+   "ciro_simdiki": 79504453.809,
+   "ciro_degisim": 0.8269487744360238
   },
   {
    "santral": "ÇIRAKDAMI HES-40W000000005634E",
    "mekanizma": "PTF",
-   "uretim_onceki": 15013.48,
-   "uretim_simdiki": 25556.72,
-   "uretim_degisim": 0.7022515765831774,
-   "ciro_onceki": 41816679.68,
-   "ciro_simdiki": 74193679.8164,
-   "ciro_degisim": 0.7742604239304349
+   "uretim_onceki": 15438.48,
+   "uretim_simdiki": 25817.48,
+   "uretim_degisim": 0.6722812090309409,
+   "ciro_onceki": 43093169.12,
+   "ciro_simdiki": 75018659.2084,
+   "ciro_degisim": 0.7408480448374135
   },
   {
    "santral": "MENTAŞ HES-40W000000000410O",
    "mekanizma": "PTF",
    "uretim_onceki": 5281.0,
-   "uretim_simdiki": 19904.98,
-   "uretim_degisim": 2.7691687180458247,
+   "uretim_simdiki": 20172.72,
+   "uretim_degisim": 2.819867449346715,
    "ciro_onceki": 17210692.650000002,
-   "ciro_simdiki": 66897668.8132,
-   "ciro_degisim": 2.8869829456399008
-  },
-  {
-   "santral": "ERZURUM AKSU HES-40W0000000056548",
-   "mekanizma": "PTF",
-   "uretim_onceki": 5137.62,
-   "uretim_simdiki": 14287.88,
-   "uretim_degisim": 1.781030905360848,
-   "ciro_onceki": 14213737.7006,
-   "ciro_simdiki": 41925221.8329,
-   "ciro_degisim": 1.949626812877673
+   "ciro_simdiki": 67807848.2697,
+   "ciro_degisim": 2.9398674794009523
   },
   {
    "santral": "DALAMAN HES-40W000000000271C",
    "mekanizma": "PTF",
-   "uretim_onceki": 2192.5,
-   "uretim_simdiki": 13840.09,
-   "uretim_degisim": 5.312469783352338,
-   "ciro_onceki": 6140794.6245,
-   "ciro_simdiki": 41792764.8985,
-   "ciro_degisim": 5.80575844887548
+   "uretim_onceki": 2217.02,
+   "uretim_simdiki": 14347.310000000001,
+   "uretim_degisim": 5.471439139024457,
+   "ciro_onceki": 6216284.8017,
+   "ciro_simdiki": 43387227.2063,
+   "ciro_degisim": 5.979607368445324
+  },
+  {
+   "santral": "ERZURUM AKSU HES-40W0000000056548",
+   "mekanizma": "PTF",
+   "uretim_onceki": 5169.2699999999995,
+   "uretim_simdiki": 14393.64,
+   "uretim_degisim": 1.7844627964877056,
+   "ciro_onceki": 14309421.6268,
+   "ciro_simdiki": 42257164.7923,
+   "ciro_degisim": 1.9531008236668979
   },
   {
    "santral": "OVA RES-40W000000010403F",
    "mekanizma": "PTF",
-   "uretim_onceki": 9755.11,
-   "uretim_simdiki": 9001.54,
-   "uretim_degisim": -0.07724874450416241,
-   "ciro_onceki": 25598731.7056,
-   "ciro_simdiki": 24831192.523,
-   "ciro_degisim": -0.029983484784603442
+   "uretim_onceki": 9810.44,
+   "uretim_simdiki": 9352.6,
+   "uretim_degisim": -0.04666865094735817,
+   "ciro_onceki": 25763577.1246,
+   "ciro_simdiki": 25938699.03,
+   "ciro_degisim": 0.006797266720885098
   },
   {
    "santral": "GÖKYAR HES-40W0000000099828",
    "mekanizma": "PTF",
-   "uretim_onceki": 3057.18,
-   "uretim_simdiki": 5011.65,
-   "uretim_degisim": 0.6393048495672482,
-   "ciro_onceki": 8633410.3719,
-   "ciro_simdiki": 15061070.0977,
-   "ciro_degisim": 0.7445099270064504
+   "uretim_onceki": 3108.14,
+   "uretim_simdiki": 5120.39,
+   "uretim_degisim": 0.647412922197842,
+   "ciro_onceki": 8787775.4583,
+   "ciro_simdiki": 15402836.3455,
+   "ciro_degisim": 0.7527571589180873
   },
   {
    "santral": "AKINCI HES KAYSERİ-40W000000012823K",
    "mekanizma": "YEKDEM",
-   "uretim_onceki": 3591.99,
+   "uretim_onceki": 3594.04,
    "uretim_simdiki": 4666.7,
-   "uretim_degisim": 0.29919626725018733,
-   "ciro_onceki": 9572294.150999999,
+   "uretim_degisim": 0.2984552203091786,
+   "ciro_onceki": 9577757.195999999,
    "ciro_simdiki": 13465296.179999998,
-   "ciro_degisim": 0.4066947763607227
+   "ciro_degisim": 0.40589241347896876
   },
   {
    "santral": "BERRAKSU HES-40W000000017983A",
    "mekanizma": "PTF",
    "uretim_onceki": 542.89,
-   "uretim_simdiki": 3399.75,
-   "uretim_degisim": 5.262318333364034,
+   "uretim_simdiki": 3414.7200000000003,
+   "uretim_degisim": 5.289892980161728,
    "ciro_onceki": 1590211.1893,
-   "ciro_simdiki": 10131495.1601,
-   "ciro_degisim": 5.37116329470667
+   "ciro_simdiki": 10181322.4244,
+   "ciro_degisim": 5.402497034926379
   },
   {
    "santral": "AKSU HES MALATYA-40W0000000072780",
    "mekanizma": "PTF",
-   "uretim_onceki": 530.22,
-   "uretim_simdiki": 2213.01,
-   "uretim_degisim": 3.1737580626909585,
-   "ciro_onceki": 1502049.4504,
-   "ciro_simdiki": 6632943.15,
-   "ciro_degisim": 3.4159286155549866
+   "uretim_onceki": 542.75,
+   "uretim_simdiki": 2249.2,
+   "uretim_degisim": 3.1440810686319667,
+   "ciro_onceki": 1539671.2806,
+   "ciro_simdiki": 6746628.8406,
+   "ciro_degisim": 3.3818631454701693
   },
   {
    "santral": "GİRESUN AKSU HES",
    "mekanizma": "PTF",
-   "uretim_onceki": 933.7,
-   "uretim_simdiki": 1634.1,
-   "uretim_degisim": 0.7501338759772944,
-   "ciro_onceki": 2607002.417,
-   "ciro_simdiki": 4758883.854,
-   "ciro_degisim": 0.8254236447836789
+   "uretim_onceki": 977.7,
+   "uretim_simdiki": 1658.1,
+   "uretim_degisim": 0.6959189935563055,
+   "ciro_onceki": 2739663.5270000002,
+   "ciro_simdiki": 4834286.214,
+   "ciro_degisim": 0.7645547222704621
   },
   {
    "santral": "KEMER HES-40W000000011207A",
