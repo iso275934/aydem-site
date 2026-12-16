@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-16T03:38:19+03:00",
+ "olusturma": "2026-12-16T18:32:59+03:00",
  "yil": 2026,
  "onceki_yil": 2025,
  "baslangic": "2026-10-01",
@@ -761,33 +761,33 @@
    "gun": 76,
    "etiket": "15.12",
    "uretim_onceki": 5698.92,
-   "uretim_simdiki": 8083.139999999999,
-   "uretim_degisim": 0.41836347939609597,
+   "uretim_simdiki": 8093.91,
+   "uretim_degisim": 0.42025331115369213,
    "ciro_onceki": 15257854.106,
-   "ciro_simdiki": 23495471.1528,
-   "ciro_degisim": 0.5398935518436134
+   "ciro_simdiki": 23526908.2605,
+   "ciro_degisim": 0.5419539403806644
   }
  ],
  "ozet": {
   "uretim": {
    "onceki": 270213.07999999996,
-   "simdiki": 540472.7000000001,
-   "oran": 2.000172234445498
+   "simdiki": 540483.4700000001,
+   "oran": 2.0002120918794906
   },
   "ciro": {
    "onceki": 693309142.2607998,
-   "simdiki": 1519074051.061,
-   "oran": 2.191048636842546
+   "simdiki": 1519105488.1687,
+   "oran": 2.1910939804068863
   }
  },
  "ortalamalar": [
   {
    "donem": "01.10.2025 → 15.12.2026",
    "gun": 441,
-   "ort_uretim_mwh": 6514.674920634921,
-   "ort_ciro_tl": 15558344.650099998,
-   "oran_uretim": 1.0916097858101195,
-   "oran_ciro": 1.2847007127586985,
+   "ort_uretim_mwh": 6514.699342403628,
+   "ort_ciro_tl": 15558415.936058503,
+   "oran_uretim": 1.0916274461008806,
+   "oran_ciro": 1.2847214131329248,
    "referans": false
   },
   {
@@ -795,8 +795,8 @@
    "gun": 31,
    "ort_uretim_mwh": 3248.8190322580645,
    "ort_ciro_tl": 8200991.122961288,
-   "oran_uretim": 2.1889439898393066,
-   "oran_ciro": 2.437244006442915,
+   "oran_uretim": 2.188987608928246,
+   "oran_ciro": 2.4372944449993947,
    "referans": false
   },
   {
@@ -804,8 +804,8 @@
    "gun": 30,
    "ort_uretim_mwh": 3558.47,
    "ort_ciro_tl": 8982113.175783334,
-   "oran_uretim": 1.9984664461796344,
-   "oran_ciro": 2.225291094663345,
+   "oran_uretim": 1.9985062696223823,
+   "oran_ciro": 2.225337146872424,
    "referans": false
   },
   {
@@ -813,15 +813,15 @@
    "gun": 31,
    "ort_uretim_mwh": 3669.1454838709683,
    "ort_ciro_tl": 9826078.84772258,
-   "oran_uretim": 1.9381850422660785,
-   "oran_ciro": 2.0341599910895876,
+   "oran_uretim": 1.938223664481234,
+   "oran_ciro": 2.0342020878568086,
    "referans": false
   },
   {
    "donem": "Ekim 2026 (1 Ekim → 15.12)",
    "gun": 76,
-   "ort_uretim_mwh": 7111.482894736843,
-   "ort_ciro_tl": 19987816.46132895,
+   "ort_uretim_mwh": 7111.624605263159,
+   "ort_ciro_tl": 19988230.107482895,
    "oran_uretim": null,
    "oran_ciro": null,
    "referans": true
@@ -982,11 +982,11 @@
    "santral": "BERRAKSU HES-40W000000017983A",
    "mekanizma": "PTF",
    "uretim_onceki": 542.89,
-   "uretim_simdiki": 3507.7000000000003,
-   "uretim_degisim": 5.461161561273924,
+   "uretim_simdiki": 3518.4700000000003,
+   "uretim_degisim": 5.480999834220561,
    "ciro_onceki": 1590211.1893,
-   "ciro_simdiki": 10539222.4791,
-   "ciro_degisim": 5.627561515108753
+   "ciro_simdiki": 10570659.5868,
+   "ciro_degisim": 5.6473306551522455
   },
   {
    "santral": "AKSU HES MALATYA-40W0000000072780",
